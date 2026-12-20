@@ -1,0 +1,39 @@
+# SupportTune AI — Local Windows Development & CPU Inference Dependencies
+#
+# Use this file in your local .venv for:
+# - Dataset downloading, cleaning, and splitting
+# - Local CPU inference and FastAPI backend serving
+# - Running automated tests (pytest)
+#
+# Note on PyTorch (CPU):
+# Standard PyPI `torch` works on Windows CPU, or you can install the smaller
+# CPU-only wheel first via:
+#   pip install torch --index-url https://download.pytorch.org/whl/cpu
+#
+# QLoRA GPU training dependencies (`trl`, `bitsandbytes`) are intentionally
+# separated into requirements-train.txt for Google Colab / Kaggle CUDA GPUs.
+
+# Web API & Configuration
+fastapi>=0.115.0,<1.0.0
+uvicorn[standard]>=0.30.0,<1.0.0
+pydantic>=2.7.0,<3.0.0
+python-dotenv>=1.0.1,<2.0.0
+pyyaml>=6.0.1,<7.0.0
+
+# ML / Hugging Face (CPU-compatible)
+torch>=2.3.0,<2.7.0
+transformers>=4.44.0,<4.50.0
+datasets>=2.20.0,<4.0.0
+peft>=0.12.0,<0.15.0
+accelerate>=0.33.0,<1.5.0
+sentencepiece>=0.2.0,<0.3.0
+safetensors>=0.4.3,<1.0.0
+
+# Data & Evaluation
+pandas>=2.2.0,<3.0.0
+scikit-learn>=1.5.0,<2.0.0
+evaluate>=0.4.2,<1.0.0
+
+# Testing
+pytest>=8.0.0,<9.0.0
+httpx>=0.27.0,<1.0.0
