@@ -1,0 +1,53 @@
+@'
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Machine learning models and checkpoints
+models/
+checkpoints/
+adapters/
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+
+# Datasets and generated training outputs
+data/raw/
+data/processed/
+outputs/
+runs/
+wandb/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Frontend
+node_modules/
+dist/
+build/
+
+# IDE and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+'@ | Set-Content -Encoding UTF8 .gitignore
