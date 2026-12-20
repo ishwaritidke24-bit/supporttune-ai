@@ -18,8 +18,8 @@ Build **SupportTune AI**, an end-to-end open-source LLM fine-tuning and evaluati
 ## Current State
 
 - **Current Phase:** Phase 2 — Project Structure & Environment Setup
-- **Last Verified Milestone:** Initial `README.md` and `.gitignore` committed and pushed to `ishwaritidke24-bit/supporttune-ai`
-- **Next Action:** Scaffold the project folder structure and install/verify Python dependencies
+- **Last Verified Milestone:** Project directory structure created and verified (`src/supporttune/` package layout added; existing directories preserved)
+- **Next Action:** Inspect the existing project directories and configure Python dependencies
 
 ## Important Blockers & Decisions
 
@@ -38,7 +38,7 @@ Build **SupportTune AI**, an end-to-end open-source LLM fine-tuning and evaluati
 - [x] `.gitignore` created
 - [x] GitHub remote configured
 - [x] Initial README committed and pushed
-- [ ] Project folder structure
+- [x] Project folder structure
 - [ ] Python dependencies and configuration
 - [ ] Dataset download and inspection
 - [ ] Dataset cleaning, deduplication and splitting

@@ -16,6 +16,16 @@ Chronological record of verified setup steps, implementation decisions, issues, 
 - Created the initial README.
 - Committed and pushed the initial README and `.gitignore`.
 
+### Directory Structure Creation
+
+- **Phase:** Phase 2 — Project Structure & Environment Setup
+- **Objective:** Create and verify the initial project directory structure.
+- **Files/directories created:** `src/supporttune/`, its `data/`, `training/`, `evaluation/`, `inference/`, and `api/` subdirectories, plus `src/supporttune/__init__.py`.
+- **Existing directories preserved:** `data/raw`, `data/processed`, `notebooks`, `frontend`, `tests`, `docs`, `scripts`, `outputs`.
+- **Verification:** Agent reported successful directory-tree verification with zero creation errors.
+- **Issues/observations:** Existing `backend/`, `evaluation/`, and `training/` directories were discovered. They have not been inspected or modified.
+- **Next step:** Inspect existing files and determine the canonical project structure before installing dependencies.
+
 ---
 
 ## Entry Template (For Future Updates)
